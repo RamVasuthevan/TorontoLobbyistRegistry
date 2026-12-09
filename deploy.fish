@@ -1,6 +1,6 @@
 #!/usr/bin/fish
 
-set -x SERVER_IP 192.34.62.11
+set -x SERVER_IP 147.182.141.143
 pipenv install
 pipenv run python main.py
 rsync -avz --delete ./ root@$SERVER_IP:/root/TorontoLobbyistRegistry
