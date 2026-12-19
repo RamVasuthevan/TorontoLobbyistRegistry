@@ -532,11 +532,11 @@
         },
         "pip": {
             "hashes": [
-                "sha256:6c36ae7da8695be67e3cd9f7d87919667ced53f57ce2ede75d89b5912ed2bc4c",
-                "sha256:f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13"
+                "sha256:5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb",
+                "sha256:ee241985dd691cdaad474d27452e5014a546fb24b174c8b6419f8b77792c6a79"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==26.3"
+            "version": "==26.3.1"
         },
         "platformdirs": {
             "hashes": [
@@ -756,12 +756,12 @@
         },
         "sqlite-utils": {
             "hashes": [
-                "sha256:5c54dc4d77260b44e8d0ccf4461c321c40ca1451dd6b6a63398ed058722aff13",
-                "sha256:e92aa6c2bcefa1877cbd56e8da6fe3924ca5b45954f98e7d738c49d19325fa0d"
+                "sha256:4c62aae2e8d491080157172dbb3cb57988d7b547f3b1a8be4b72bb646af9c2fa",
+                "sha256:aa789748a5dd8b6517f92e97d2aa609040d80f209bc32e1a7c3af8ecc247b0c5"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.10'",
-            "version": "==4.2.2"
+            "markers": "python_version >= '3.11'",
+            "version": "==4.4"
         },
         "tabulate": {
             "hashes": [
